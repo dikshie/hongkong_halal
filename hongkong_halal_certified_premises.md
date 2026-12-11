@@ -2,6 +2,7 @@
 
 ## Halal Certified Food Premises (Hong Kong & Macau)
 
+> **Interactive Google Map:** [Hongkong Halal Food (Google My Maps)](https://www.google.com/maps/d/edit?mid=17FpHnT5XGwIjmZsHWyZ85STlvvPkxhY&usp=sharing)  
 > **Updated:** 30 November 2026 (synced with official directory at [islamictrusthk.org](https://islamictrusthk.org/list-of-halal-certified-restaurants-in-hong-kong--macau-br-) / [halalhk.org](https://halalhk.org/))  
 > **Total Premises:** 255 across 9 sections  
 > **Certification Types:** `H` = Halal Restaurant · `HK` = Halal Kitchen Restaurant · `HF` = Halal Friendly Restaurant ([Category Details](https://islamictrusthk.org/categories-of-halal-certificates))
