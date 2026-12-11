@@ -2,7 +2,7 @@
 
 Google My Maps & Google Sheets-ready dataset (CSV & Markdown) synced with the official directory published by **The Incorporated Trustees of the Islamic Community Fund of Hong Kong** ([islamictrusthk.org](https://islamictrusthk.org/list-of-halal-certified-restaurants-in-hong-kong--macau-br-) / [halalhk.org](https://halalhk.org/), **Updated 30 November 2026**).
 
-> **Interactive Google Map (all 255 premises):** [Hongkong Halal Food — Open in Google Maps](https://www.google.com/maps/d/edit?mid=17FpHnT5XGwIjmZsHWyZ85STlvvPkxhY&usp=sharing)
+> **Interactive Google Map (all 255 premises):** [Hongkong Halal Food — Open in Google Maps](https://www.google.com/maps/d/viewer?mid=17FpHnT5XGwIjmZsHWyZ85STlvvPkxhY)
 
 ## Repository Contents
 
