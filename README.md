@@ -49,13 +49,40 @@ Region,No,Name,Address,Area,Tel,Cuisine,Type,Expiry Date,Map Address,Latitude,Lo
 - **`Google Maps URL`**: Official `maps.app.goo.gl` place link where provided (243/255 entries).
 - **`Website`**: Official restaurant/hotel website URL where provided (167/255 entries).
 
-## Uploading to Google My Maps
+## Uploading to Google Maps (Google My Maps)
 
-1. Go to [Google My Maps](https://www.google.com/mymaps) and click **Create a New Map**.
-2. In the untitled layer, click **Import** and upload [`hongkong_halal_certified_premises.csv`](hongkong_halal_certified_premises.csv).
-3. **Choose columns to position your placemarks:** Select **`Latitude`** and **`Longitude`** (auto-detected by Google My Maps for 100% error-free placement; alternatively, **`Map Address`** is also fully geocodable).
-4. **Choose a column to title your markers:** Select **`Name`**.
-5. *(Optional)* Click **Uniform style → Group places by → `Region`** (or **`Type`**) to color-code pins by region or certification category (`H` / `HK` / `HF`).
+Google Maps accepts CSV uploads through **Google My Maps** (on a desktop browser), and once uploaded you can view the map directly in the regular **Google Maps app** on iOS and Android.
+
+### Step 1: Import the CSV in Google My Maps
+1. Open [Google My Maps](https://www.google.com/mymaps) in a desktop browser and sign in with your Google account.
+2. Click **+ Create a New Map** (top left).
+3. Click **Untitled map** to rename it (e.g., *Hong Kong & Macau Halal Restaurants*).
+4. Under **Untitled layer** in the left panel, click **Import**.
+5. Drag and drop (or browse for) [`hongkong_halal_certified_premises.csv`](hongkong_halal_certified_premises.csv) from your computer (or import it from Google Drive).
+
+### Step 2: Position & Title the Pins
+1. **Choose columns to position your placemarks:**
+   - Check **`Latitude`** and **`Longitude`** (usually auto-detected by Google My Maps — confirm `Latitude` is set to *Latitude* and `Longitude` is set to *Longitude*). This places all **255/255** pins immediately with zero geocoding errors.
+   - *(Alternative: you can check **`Map Address`** instead to let Google geocode by address.)*
+   - Click **Continue**.
+2. **Choose a column to title your markers:**
+   - Select **`Name`**, then click **Finish**.
+
+### Step 3: Color-Code Pins by Region or Halal Type (Optional)
+1. Under the imported layer, click **Uniform style**.
+2. Change **Group places by** from *Uniform style* to:
+   - **`Type`** — groups and color-codes pins into `H` (Halal Restaurant), `HK` (Halal Kitchen), and `HF` (Halal Friendly), **or**
+   - **`Region`** — groups pins by Hong Kong Island, Kowloon, New Territories, Lantau, Airport, Hotel Restaurants, Theme Park Restaurants, Lamma Island, and Macau.
+3. Click any pin on the map to view its full details (`Address`, `Area`, `Tel`, `Cuisine`, `Type`, `Expiry Date`, plus clickable **`Google Maps URL`** and **`Website`** links).
+
+### Step 4: View Your Map in the Google Maps Mobile App
+1. Open the **Google Maps** app on your phone (signed into the same Google account).
+2. Tap **You** (or **Saved**) in the bottom bar.
+3. Scroll down and tap **Maps**.
+4. Select your saved map (*Hong Kong & Macau Halal Restaurants*) to overlay all 255 Halal pins directly inside Google Maps while navigating around Hong Kong & Macau.
+
+### Sharing Your Map
+- Click **Share** in Google My Maps to enable link sharing (anyone with the link can view it in Google Maps).
 
 ## Importing into Google Sheets
 
